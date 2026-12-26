@@ -8,4 +8,5 @@ Human decisions do not follow the transitive property. So if a human prefers gif
 
 ### Ideas For Improvment
 
-Instead of having them pick between a large mass of their whole list, a preprocessing step of seperating all gifts into buckets (Something like "high", "medium", and "low") would do well. Then the effect of the human nontransitivity would only be bucket-local and affect orderings within the highest priority gifts only, and not between gifts of different priority.
+ - Allow them to add on to the existing gift lift after the inital sorting, by using binary insertion.
+ - Instead of having them pick between a large mass of their whole list, a preprocessing step of seperating all gifts into buckets (Something like "high", "medium", and "low") would do well. Then the effect of the human nontransitivity would only be bucket-local and affect orderings within the highest priority gifts only, and not between gifts of different priority.
